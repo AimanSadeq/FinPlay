@@ -5,6 +5,19 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 28 Dec 2026: One line on top of a phone in full screen, and view-only as a chip in the row (website)
+
+- **Email:** none. Aiman sent a laptop screenshot in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** drop the title on phones; the view-only notice must not be a line of its own taking space from the whole screen, it is to be incorporated somewhere else. Aiman saw first pictures and said "merge" while a round of independent checks was still running.
+- **What changed:** repository `AimanSadeq/finance-gamification`, branch `fix/full-screen-one-line-phone`, pull request #183, merged to `main` as `a019d32` on 28 Dec 2026 at 10:18 UTC. Live on finplay.viftraining.com at 10:20 UTC. Nothing changed in this repository (the mobile app).
+  - View-only: in full screen the banner above the page is put away on every device. The control row carries a chip instead (an eye and "View-only"; on a phone the eye alone). A tap or a click shows the full sentence with the leader's name. With full screen off the banner is back.
+  - Phones in full screen: one line on top (the view tabs, the eye, "More" as three dots, the full-screen button). The title, the sync chip and the team and round badges are behind "More". On a 390px phone as a view-only member the board starts 62px down (it was 131px after #182 and 219px before it).
+  - Not asked for, done to make room: the timer is no longer drawn on a facilitator's phone in full screen (the site header never showed it on phones); the tabs no longer slide away on scroll, since the one line stays at the top.
+- **Pending:**
+  - The independent checks of this change were still running at merge time. Anything they confirm goes into a follow-up pull request, to be merged only on Aiman's word.
+  - Found by the checks and not caused by this change: a facilitator looking at a team without a seat in it gets no board on the decision steps (the board's data request is refused). To be confirmed and reported to Aiman.
+  - The research amendments log in the website repository has no entry for the full-screen changes (#181, #182, #183). Add one only if Aiman asks.
+
 ## 24 Dec 2026, later: A short top on phones in full screen, and the fixes from the check (website)
 
 - **Email:** none. Aiman sent a screenshot from a phone in the same Claude Code session, so there is no email to mark "Done".
