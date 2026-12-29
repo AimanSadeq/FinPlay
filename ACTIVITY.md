@@ -13,8 +13,9 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - The orange notice under the decisions names each decision with its amount instead of its number.
   - A view-only member, or a facilitator who only looks at a team, no longer sees a Confirm button they cannot press.
   - "1 pending" and the notice go when the amount is typed back to 0. The notice's green button is the step's own Confirm.
+  - Amendments log: row A147, pull request #192 ("Proceed", 29 Dec 2026). The next free ID is A148.
 - **Pending:**
-  - No row in the amendments log yet for #191 (the next free ID is A147).
+  - The yellow columns of row A147 are a draft for Aiman to confirm, like those of A131 to A146.
   - Once decisions are locked, a view-only member on a laptop can still see "Unlock Decisions".
   - On hold until Aiman asks, to be raised one at a time: the yellow columns of the amendments log, the missing words for four of its rows, and the old settings files of pull request #179.
   - Only Chromium was used for the pictures. The live game was not signed in to.
