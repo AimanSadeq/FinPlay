@@ -5,6 +5,17 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: No "Unlock Decisions" button for a view-only member (website)
+
+- **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** "Proceed" (hide the button in a test copy and show pictures), then "Yes, merge it once the checks pass and add A148" (29 Dec 2026).
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #193, merged as `4b18fc5` at 15:59 UTC, live on finplay.viftraining.com by 16:03 UTC. Nothing changed in this repository (the mobile app).
+  - Once decisions are locked, a view-only member, or a facilitator who only looks at a team, sees the green "Locked" tag and no longer an "Unlock Decisions" button they cannot press. The team leader keeps the button.
+  - Amendments log: row A148, pull request #194. The next free ID is A149.
+- **Pending:**
+  - The yellow columns of rows A131 to A148 are a draft for Aiman to confirm (on hold).
+  - Only Chromium was used for the pictures. The live game was not signed in to.
+
 ## 29 Dec 2026: Three small fixes around the decisions that wait for Confirm (website)
 
 - **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
@@ -16,7 +27,6 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - Amendments log: row A147, pull request #192 ("Proceed", 29 Dec 2026). The next free ID is A148.
 - **Pending:**
   - The yellow columns of row A147 are a draft for Aiman to confirm, like those of A131 to A146.
-  - Once decisions are locked, a view-only member on a laptop can still see "Unlock Decisions".
   - On hold until Aiman asks, to be raised one at a time: the yellow columns of the amendments log, the missing words for four of its rows, and the old settings files of pull request #179.
   - Only Chromium was used for the pictures. The live game was not signed in to.
 
