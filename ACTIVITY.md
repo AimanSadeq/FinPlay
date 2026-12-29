@@ -5,6 +5,20 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: Financing and Investing fill the screen, a reopened decision opens by itself, no 0 under a decision (website)
+
+- **Email:** none. Aiman asked for these in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** "I want the financing and investing to be the same as the operating", then "Merge" after the pictures; "Fix the Unlock decisions fault too" and "Yes, merge the Unlock fix once its tests pass"; "remove the 0 under every decision until someone makes a decision using any of the options" and "Merge once the tests pass"; "Add today's changes to the amendments log" "Yes, merge the log once its checks pass" and "Add the ten earlier changes to the log too" (29 Dec 2026). The three screens "are good": the box in the middle of each board stays as it is.
+- **What changed:** repository `AimanSadeq/finance-gamification`, live on finplay.viftraining.com. Nothing changed in this repository (the mobile app).
+  - Pull request #187, merged as `ef9892e` at 13:39 UTC, live at 13:41 UTC: the Financing and Investing boards fill the window in the frame of the Operating board (at 1366 by 768 about 80% of the window instead of 57%). Operating also grows taller on large screens out of full screen. Phones keep their drawings.
+  - Pull request #188, merged as `e1485af` at 13:47 UTC, live at 13:49 UTC: when a confirmed decision is opened again, the leader's screen opens by itself within a few seconds, even if the unlock message did not reach it. This closes the older fault noted as pending below. Its cause was described wrongly there: no button on the website uses the facilitator's unlock for all teams; the real cause is a lost message.
+  - Pull request #189, merged as `66754cc` at 13:59 UTC, live at 14:01 UTC: no 0 under a decision until it has an amount, on the three boards, phones and laptops. The totals along the bottom still show $0.
+  - Pull request #190, merged as `53d5c4e` at 14:32 UTC: amendments log rows A131 to A136 (pull requests #184 to #189) and A137 to A146 (the earlier #165, #166 and #176 to #183). 146 rows in all; the next free ID is A147. Only documents changed.
+- **Pending:**
+  - The yellow columns of the sixteen new rows in the amendments log are a draft for Aiman to confirm. Aiman's own words are missing for #165, #166, #179 and #180, and the time of the request for those and #176 to #178.
+  - Pull request #179 (security, 26 Nov) asked for the values of two old settings files to be replaced. The record does not say whether that was done.
+  - Known limits: a tablet held upright keeps some space under the boards. Only Chromium was measured, no Safari, Firefox or real tablet. The live game was not signed in to for these checks.
+
 ## 29 Dec 2026: One line above the board on tablets, and a fix for steps that stopped in some laptop windows (website)
 
 - **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
