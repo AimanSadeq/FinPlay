@@ -5,6 +5,20 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: Three small fixes around the decisions that wait for Confirm (website)
+
+- **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** "Yes, fix the three and show me the pictures", then "Yes, merge the three fixes once the checks pass" (29 Dec 2026).
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #191, merged as `352682b` at 14:53 UTC, live on finplay.viftraining.com at 14:55 UTC. Nothing changed in this repository (the mobile app).
+  - The orange notice under the decisions names each decision with its amount instead of its number.
+  - A view-only member, or a facilitator who only looks at a team, no longer sees a Confirm button they cannot press.
+  - "1 pending" and the notice go when the amount is typed back to 0. The notice's green button is the step's own Confirm.
+- **Pending:**
+  - No row in the amendments log yet for #191 (the next free ID is A147).
+  - Once decisions are locked, a view-only member on a laptop can still see "Unlock Decisions".
+  - On hold until Aiman asks, to be raised one at a time: the yellow columns of the amendments log, the missing words for four of its rows, and the old settings files of pull request #179.
+  - Only Chromium was used for the pictures. The live game was not signed in to.
+
 ## 29 Dec 2026: Financing and Investing fill the screen, a reopened decision opens by itself, no 0 under a decision (website)
 
 - **Email:** none. Aiman asked for these in the same Claude Code session, so there is no email to mark "Done".
