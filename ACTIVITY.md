@@ -5,6 +5,19 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: A green eye with a tick instead of the "Locked" line on phones (website)
+
+- **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** offered three ways for the "Locked" tag on a view-only member's phone, Aiman chose "C": the eye turns green with a small tick, the thin line goes, and a tap on the eye says it in words. After the pictures: "Merge once the check passes", then "Merge once the second check passes", and "Tell me when it's live".
+- **What changed:** repository `AimanSadeq/finance-gamification`, branch `feat/full-screen-locked-eye`, pull request #185, merged to `main` as `2773e90` on 29 Dec 2026 at 08:34 UTC. Live on finplay.viftraining.com at 08:35 UTC. Nothing changed in this repository (the mobile app).
+  - Phones in full screen, for a view-only member and for a facilitator looking at a team: once the decisions are locked the eye is green with a small tick and the "Locked" tag has no line of its own, so the board starts 26px higher. A tap on the eye says who can act, that the decisions are locked and which are final.
+  - Nothing moves any more on a member's phone at the moment the leader confirms.
+  - The leader, a team without a leader yet, self-paced learners, tablets and laptops keep the row as it was. Only the eye's pop-up and its name for a screen reader have the extra sentence there.
+  - Independent checks before the merge found small things and nothing serious, first six, then five in the fixes; all were fixed: the old tag flashing while a page opens (and its wait has an end, three seconds, for a connection that hangs), numbers in place of names while the list loads, a long pop-up by keyboard, the pop-up in very narrow windows, gaps in the tests.
+- **Pending:**
+  - The second choice offered to Aiman, nothing built: whether tablets between about 770 and 1080px may leave out the step's title when the row would otherwise take a second line.
+  - Known limits: a browser without `:has()` (Safari before 15.4) shows both the green eye and the tag; the red "Expired" tag still takes a thin line on a view-only member's phone. Only Chromium was measured, no Safari, Firefox or real phone.
+
 ## 29 Dec 2026: The alerts button on the top line, and the fixes from the checks (website)
 
 - **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
