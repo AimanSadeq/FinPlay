@@ -5,6 +5,20 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: Narration plays on a laptop that still holds an old sign-in, and pull request #94 closed (website)
+
+- **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** "Yes" (compare the old pull request #94 with the November security fixes), "Proceed" (build what was still missing), "Proceed" (merge, close #94, add row A149), and "Answer is A. Merge" (merge with the GitGuardian check failed, after its cause was explained) (29 Dec 2026).
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #195, merged as `55d3fd5` at 16:22 UTC, live on finplay.viftraining.com by 16:24 UTC. Nothing changed in this repository (the mobile app).
+  - Since pull request #179 (26 Nov) narration was refused on a presenting laptop that still held an old team or self-paced sign-in, because the page then left out the facilitator password. The password now goes with every request.
+  - A team sign-in from before the last Reset no longer works for narration, and an expired self-paced sign-in cannot be renewed.
+  - GitGuardian marked one line as a password. It is the name of a storage key, which the live code already had; no secret is in the change.
+  - Pull request #94 (22 Oct) is closed with a note: #179 and #195 cover it.
+  - Amendments log: row A149. The next free ID is A150.
+- **Pending:**
+  - The narration was not played on the live site for this check, and the live game was not signed in to.
+  - The yellow columns of rows A131 to A149 are a draft for Aiman to confirm (on hold).
+
 ## 29 Dec 2026: No "Unlock Decisions" button for a view-only member (website)
 
 - **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
@@ -13,7 +27,6 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - Once decisions are locked, a view-only member, or a facilitator who only looks at a team, sees the green "Locked" tag and no longer an "Unlock Decisions" button they cannot press. The team leader keeps the button.
   - Amendments log: row A148, pull request #194. The next free ID is A149.
 - **Pending:**
-  - The yellow columns of rows A131 to A148 are a draft for Aiman to confirm (on hold).
   - Only Chromium was used for the pictures. The live game was not signed in to.
 
 ## 29 Dec 2026: Three small fixes around the decisions that wait for Confirm (website)
