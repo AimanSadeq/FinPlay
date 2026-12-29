@@ -5,6 +5,20 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: One line above the board on tablets, and a fix for steps that stopped in some laptop windows (website)
+
+- **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** "Proceed" to leaving out the step's title on tablets where the top row would otherwise need a second line; then "Yes, add it and show me the pictures" to leaving out the team's name with the round, and "Locked" beside "Unlock Decisions", where the row still needs room. Then "Merge once the second check passes" (29 Dec 2026).
+- **What changed:** repository `AimanSadeq/finance-gamification`, branch `feat/full-screen-tablet-title`, pull request #186, merged to `main` as `8845ae5` on 29 Dec 2026 at 12:58 UTC. Live on finplay.viftraining.com at 12:59 UTC. Nothing changed in this repository (the mobile app).
+  - Tablets in full screen: the top row leaves out the step's title, then the second of two signs for one lock, then the team's name with its round, each only where the row would otherwise take a second line. The board then starts 43px higher (50px for a member). A facilitator looking at a team keeps the team's name. A wide tablet and a laptop with enough room keep everything; phones keep their own row.
+  - At the press of Confirm or Unlock the row stays still: Confirm is no longer yellow once it is pressed, and "Unlock Decisions" is there with the answer, greyed out until the saved decisions read as locked (three seconds at the most).
+  - Fault fixed: in a browser whose scroll bar takes room (mostly Windows with a mouse) a step in full screen stopped with "Something went wrong" at some window sizes, from about 640px wide up. It was on the site since the full-screen view (#181).
+  - Fault fixed: the operating board could flicker at a few exact window sizes with a mouse. The top row now has one height for so many lines at every step (up to 2px taller in some mouse windows than before).
+  - Independent checks before the merge: two on the change, and one more on the corrections after the second; none found a blocker in the finished change, and their small findings were corrected. On the final version: whole test suite 5,019 passed, 152 of 152 deliberate breaks caught, 5,306 window sizes with a real scroll bar without a stop or a flicker, 24 of 24 press tests steady.
+- **Pending:**
+  - A separate, older fault, nothing built: after the facilitator's "Unlock decisions" for all teams, a leader who confirmed in the same page load keeps "Locked" with neither Unlock nor Confirm until the page is loaded again.
+  - Known limits: two lines stay once the facilitator has opened the next step, and in a few of the fullest rows on the smallest tablets. Only Chromium was measured, no Safari, Firefox or real tablet.
+
 ## 29 Dec 2026: A green eye with a tick instead of the "Locked" line on phones (website)
 
 - **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
