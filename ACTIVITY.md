@@ -5,6 +5,20 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 29 Dec 2026: The alerts button on the top line, and the fixes from the checks (website)
+
+- **Email:** none. Aiman asked for this in the same Claude Code session, so there is no email to mark "Done".
+- **Decision (Aiman):** fix everything the independent checks of #183 found and show pictures; the red alert must not stand on a line of its own. Aiman saw the pictures and said "Push, open pull request, merge".
+- **What changed:** repository `AimanSadeq/finance-gamification`, branch `fix/full-screen-alert-line`, pull request #184, merged to `main` as `44b443b` on 29 Dec 2026 at 05:48 UTC. Live on finplay.viftraining.com at 05:50 UTC. Nothing changed in this repository (the mobile app).
+  - Phones in full screen: the alerts button (its warning sign and its count) stands on the first line with the tabs, never on a line of its own. With an alert the top is about 48px shorter upright and 56px shorter sideways than before.
+  - Tablets and laptops: a row that is too long gives up the words of the alerts button and the greyed-out move button before it takes a second line. A view-only member's row is no longer a line taller than the leader's.
+  - Fixes from the checks: a facilitator with no seat can open the boards and "Previous decisions" (they answered 401); a tap on an empty part of the row can no longer reach what is under it for a view-only member; the lost-connection notice is spoken by screen readers; a short laptop window with a mouse keeps the normal row; no tab stands out of its pill or under a button, in windows down to 240px wide; the page stays where the reader left it while the row is fitted again, zoomed in or not; larger browser text; the Confirm button's place on coming back to full screen; the alerts button shows a ring when it is reached by keyboard.
+- **Pending:**
+  - Two choices offered to Aiman, nothing built: where the "Locked" tag of a view-only member's phone goes (behind "More", or the eye turning green with a small tick, or as it is), and whether tablets between about 770 and 1080px may leave out the step's title when the row would otherwise take a second line.
+  - Known limits: between about 770 and 1080px one part more can still take the row to two lines (the alert is never alone on one); in a window narrower than 271px with a lost connection the top can take one line more than before; after a phone is turned in full screen or a window is made wider, and until the reader scrolls, a teammate's change can move the text once by the height of the panel it opens (about 200px) for a reader in the lower part of the page. Only Chromium was measured, no Safari, Firefox or real phone.
+  - Seen and not changed, the same as before this change: the Confirm bar that a view-only member's phone shows while a decision waits; Unlock, Confirm and Move can be reached by keyboard inside the leader lock (the server refuses them); the focus is lost after a pop-up of the row closes; "1 pending" stays after an amount is typed back to 0; the "Case Study" button above the row costs a line on phones in a case-study session.
+  - The research amendments log in the website repository has no entry for the full-screen changes (#181, #182, #183 and this one). Add one only if Aiman asks.
+
 ## 28 Dec 2026: One line on top of a phone in full screen, and view-only as a chip in the row (website)
 
 - **Email:** none. Aiman sent a laptop screenshot in the same Claude Code session, so there is no email to mark "Done".
