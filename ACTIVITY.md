@@ -14,9 +14,13 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - Locked modules are one quiet line each; one progress bar replaces the box per module.
   - In Arabic the footer's lists stand under their headings.
   - Point 5, the lesson page: "Agree, do the three lesson page changes and show me pictures", then "Yes, merge the lesson page once its checks pass". Pull request #198, merged as `6a16238` at 07:47 UTC, live by 07:49 UTC: the green bar above a slide is white and quiet, one line of progress replaces the dots, and the counter opens a list of the slides.
+  - Points 1, 2 (related terms) and 6: "Agree, do the two small narration fixes", then "Yes, merge the small fixes once the checks pass". Pull request #199, merged as `01545a7` at 08:05 UTC, live by 08:07 UTC: one name for the directory, the related terms in Arabic (147 names written with the AI), "Sign in to hear the narration" for a visitor without a sign-in, and an SVG icon in the demo bar.
+  - Found on the way: seven of the 27 decisions opened another decision's article (the rights issue opened marketing). "Yes, link the seven decisions and merge once checks pass". Pull request #200, merged as `ec89c16` at 08:14 UTC, live by 08:16 UTC: each decision is linked to its own article, in the directory and on the game cards.
 - **Pending:**
-  - Points 1 and 2 are agreed and not built yet. Point 6 (no sound in the financial analysis demo): checked on 30 Dec, a demo visitor's narration is accepted today and all 32 clips exist; a visitor with no sign-in who opens a lesson address directly still gets "Narration unavailable". It waits for a decision. Then a reply to Ali, sent only on Aiman's word.
-  - No rows in the amendments log yet for #197 and #198 (the next free ID is A150).
+  - The Arabic version of the decision articles (about 27,000 English words are shown, in 25 articles), to be drafted, then reviewed by a native Arabic finance speaker before it goes live. The same reviewer checks the 147 related names, which are live already.
+  - "Opening operations in a new region or country" has only a short text. Linking it to the "Expansion investment" article is proposed and waits for Aiman's answer.
+  - The reply to Ali, sent only on Aiman's word. Then the email is marked "Done".
+  - No rows in the amendments log yet for #197 to #200 (the next free ID is A150).
   - Only Chromium was used for the pictures, with test data for the learner's progress.
 
 ## 29 Dec 2026: Narration plays on a laptop that still holds an old sign-in, and pull request #94 closed (website)
