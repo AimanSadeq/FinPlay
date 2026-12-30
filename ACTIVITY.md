@@ -24,7 +24,7 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - Amendments log: Aiman confirmed the yellow columns of rows A131 to A157, and rows A137, A138, A142 and A143 say that the exact words were not recovered (pull requests #207 and #208).
   - The two old settings files named in #179 held only stand-ins, and Aiman checked that the live session secret is random. Nothing has to be replaced.
 - **Pending:**
-  - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. It goes live only after a native Arabic finance speaker's review; three points on sukuk also need a Sharia reviewer. The same reviewer checks the 147 related names, which are live already.
+  - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. On 30 Dec 2026 Aiman sent the review file (`FinPlay_Arabic_Articles_Review.xlsx`) to Mohammed Yassin, email "FinPlay: please review the Arabic of the decision articles", with the nine financing decisions first. The answer is pending. It goes live only after that review: put the approved Arabic into a test copy and show Aiman first. Three points on sukuk also need a Sharia reviewer; Yassin was asked to suggest one. The same review covers the 147 related names, which are live already.
   - Most sources of the corrections were seen in search results, not on the opened page.
   - Printing a decision board from a phone adds two blank pages; an older fault, left as it is unless Aiman wants it fixed.
   - Only Chromium was used for the pictures, with test data for the learner's progress.
