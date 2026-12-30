@@ -17,11 +17,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - Points 1, 2 (related terms) and 6: "Agree, do the two small narration fixes", then "Yes, merge the small fixes once the checks pass". Pull request #199, merged as `01545a7` at 08:05 UTC, live by 08:07 UTC: one name for the directory, the related terms in Arabic (147 names written with the AI), "Sign in to hear the narration" for a visitor without a sign-in, and an SVG icon in the demo bar.
   - Found on the way: seven of the 27 decisions opened another decision's article (the rights issue opened marketing). "Yes, link the seven decisions and merge once checks pass". Pull request #200, merged as `ec89c16` at 08:14 UTC, live by 08:16 UTC: each decision is linked to its own article, in the directory and on the game cards.
   - The eighth decision, "Opening operations in a new region or country", had no article and opens "Expansion investment" now. "Proceed". Pull request #201, merged as `59ef604` at 08:27 UTC, live by 08:29 UTC.
+  - The English decision articles: 168 doubts were looked up. "Yes, apply the 177 corrections and merge once checks pass". Pull request #202, merged as `ba5aaeb` at 08:54 UTC, live by 08:56 UTC: wrong sums, journal entries, outdated rules and company examples without a source are corrected in 177 texts.
 - **Pending:**
-  - The Arabic version of the decision articles: a first draft of all 24 articles (about 27,000 English words) was written with the AI on 30 Dec and given to Aiman as a review file. It goes live only after a native Arabic finance speaker's review. The same reviewer checks the 147 related names, which are live already.
-  - While the draft was written, 168 doubts about the English articles were noted (15 recalculated from the text, the others not looked up yet). These articles are live. Aiman has the list; nothing in the English has been changed.
+  - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. It goes live only after a native Arabic finance speaker's review; three points on sukuk also need a Sharia reviewer. The same reviewer checks the 147 related names, which are live already.
+  - Most sources of the corrections were seen in search results, not on the opened page. One more English text (Retained Earnings, the interpretation of the sustainable growth rate) has an error already corrected elsewhere and waits for Aiman's answer.
   - The reply to Ali, sent only on Aiman's word. Then the email is marked "Done".
-  - No rows in the amendments log yet for #197 to #201 (the next free ID is A150).
+  - No rows in the amendments log yet for #197 to #202 (the next free ID is A150).
   - Only Chromium was used for the pictures, with test data for the learner's progress.
 
 ## 29 Dec 2026: Narration plays on a laptop that still holds an old sign-in, and pull request #94 closed (website)
