@@ -19,11 +19,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - The eighth decision, "Opening operations in a new region or country", had no article and opens "Expansion investment" now. "Proceed". Pull request #201, merged as `59ef604` at 08:27 UTC, live by 08:29 UTC.
   - The English decision articles: 168 doubts were looked up. "Yes, apply the 177 corrections and merge once checks pass". Pull request #202, merged as `ba5aaeb` at 08:54 UTC, live by 08:56 UTC: wrong sums, journal entries, outdated rules and company examples without a source are corrected in 177 texts.
   - One more line of the Retained Earnings article (the growth ratio) corrected: "Fix this". Pull request #203, merged as `0fdeaf8` at 09:11 UTC, live by 09:13 UTC.
-  - Amendments log: rows A150 to A156 for #197 to #203, pull request #204. The next free ID is A157.
+  - Printed decision boards: the empty dark bands above and below the drawing are gone. "Yes, merge the printed boards and add the log row". Pull request #205, merged as `b8838b4` at 09:23 UTC, live by 09:25 UTC.
+  - Amendments log: rows A150 to A157 for #197 to #203 and #205, pull requests #204 and #206. The next free ID is A158.
 - **Pending:**
   - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. It goes live only after a native Arabic finance speaker's review; three points on sukuk also need a Sharia reviewer. The same reviewer checks the 147 related names, which are live already.
   - Most sources of the corrections were seen in search results, not on the opened page.
-  - The printed decision boards had empty dark bands above and below the drawing. The fix is built in a test copy and shown to Aiman; it waits for the word to merge.
+  - Printing a decision board from a phone adds two blank pages; an older fault, left as it is unless Aiman wants it fixed.
   - Only Chromium was used for the pictures, with test data for the learner's progress.
 
 ## 29 Dec 2026: Narration plays on a laptop that still holds an old sign-in, and pull request #94 closed (website)
