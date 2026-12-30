@@ -20,13 +20,13 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - The English decision articles: 168 doubts were looked up. "Yes, apply the 177 corrections and merge once checks pass". Pull request #202, merged as `ba5aaeb` at 08:54 UTC, live by 08:56 UTC: wrong sums, journal entries, outdated rules and company examples without a source are corrected in 177 texts.
   - One more line of the Retained Earnings article (the growth ratio) corrected: "Fix this". Pull request #203, merged as `0fdeaf8` at 09:11 UTC, live by 09:13 UTC.
   - Printed decision boards: the empty dark bands above and below the drawing are gone. "Yes, merge the printed boards and add the log row". Pull request #205, merged as `b8838b4` at 09:23 UTC, live by 09:25 UTC.
-  - Amendments log: rows A150 to A157 for #197 to #203 and #205, pull requests #204 and #206. The next free ID is A158.
+  - Printing a decision board from a phone comes out on one page, without the two blank ones. "Yes, merge the phone printing fix and add the log row". Pull request #209, merged as `b830197` at 11:05 UTC, live by 11:07 UTC. Amendments log: row A158, pull request #210. The next free ID is A159. Not tested on a real iPhone.
+  - Amendments log: rows A150 to A157 for #197 to #203 and #205, pull requests #204 and #206.
   - Amendments log: Aiman confirmed the yellow columns of rows A131 to A157, and rows A137, A138, A142 and A143 say that the exact words were not recovered (pull requests #207 and #208).
   - The two old settings files named in #179 held only stand-ins, and Aiman checked that the live session secret is random. Nothing has to be replaced.
 - **Pending:**
   - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. On 30 Dec 2026 Aiman sent the review file (`FinPlay_Arabic_Articles_Review.xlsx`) to Mohammed Yassin, email "FinPlay: please review the Arabic of the decision articles", with the nine financing decisions first. The answer is pending. It goes live only after that review: put the approved Arabic into a test copy and show Aiman first. Three points on sukuk also need a Sharia reviewer; Yassin was asked to suggest one. The same review covers the 147 related names, which are live already.
   - Most sources of the corrections were seen in search results, not on the opened page.
-  - Printing a decision board from a phone adds two blank pages; an older fault, left as it is unless Aiman wants it fixed.
   - Only Chromium was used for the pictures, with test data for the learner's progress.
 
 ## 29 Dec 2026: Narration plays on a laptop that still holds an old sign-in, and pull request #94 closed (website)
