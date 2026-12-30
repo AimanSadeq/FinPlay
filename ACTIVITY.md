@@ -7,7 +7,7 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ## 30 Dec 2026: The learning page starts with one next step, and the Arabic footer lines up (website)
 
-- **Email:** "RE: FinPlay [ Couldn't Resist ]" from Ali AlShouli, 5 Sep 2026 (six points). Being answered point by point; it is not marked "Done" yet because points are still open.
+- **Email:** "RE: FinPlay [ Couldn't Resist ]" from Ali AlShouli, 5 Sep 2026 (six points). Answered on 30 Dec 2026: "Yes, send the reply to Ali and mark it Done". The reply covers all six points; the email and its copy have the category "Done".
 - **Decision (Aiman), 30 Dec 2026:** point 1, "Financial Terms Directory" everywhere, "Terms" on the small buttons: agreed. Point 2, related terms in Arabic and a full Arabic version of the 26 decision articles, reviewed by a native Arabic finance speaker before it goes live: agreed. Point 3, line up the Arabic footer: agreed; also remove the large padlock on locked modules and line up the topics. Point 4, three changes on the learning page: agreed, and "Yes, merge the learning page once its checks pass" after the pictures.
 - **What changed:** repository `AimanSadeq/finance-gamification`, pull request #197 (points 3 and 4), merged as `3112926` at 07:14 UTC, live on finplay.viftraining.com by 07:16 UTC. Nothing changed in this repository (the mobile app).
   - The learning page opens with the learner's next step: start, resume, the next module, the simulation, or wait for the facilitator.
@@ -21,7 +21,6 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 - **Pending:**
   - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. It goes live only after a native Arabic finance speaker's review; three points on sukuk also need a Sharia reviewer. The same reviewer checks the 147 related names, which are live already.
   - Most sources of the corrections were seen in search results, not on the opened page. One more English text (Retained Earnings, the interpretation of the sustainable growth rate) has an error already corrected elsewhere and waits for Aiman's answer.
-  - The reply to Ali, sent only on Aiman's word. Then the email is marked "Done".
   - No rows in the amendments log yet for #197 to #202 (the next free ID is A150).
   - Only Chromium was used for the pictures, with test data for the learner's progress.
 
