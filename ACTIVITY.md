@@ -21,6 +21,8 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - One more line of the Retained Earnings article (the growth ratio) corrected: "Fix this". Pull request #203, merged as `0fdeaf8` at 09:11 UTC, live by 09:13 UTC.
   - Printed decision boards: the empty dark bands above and below the drawing are gone. "Yes, merge the printed boards and add the log row". Pull request #205, merged as `b8838b4` at 09:23 UTC, live by 09:25 UTC.
   - Amendments log: rows A150 to A157 for #197 to #203 and #205, pull requests #204 and #206. The next free ID is A158.
+  - Amendments log: Aiman confirmed the yellow columns of rows A131 to A157, and rows A137, A138, A142 and A143 say that the exact words were not recovered (pull requests #207 and #208).
+  - The two old settings files named in #179 held only stand-ins, and Aiman checked that the live session secret is random. Nothing has to be replaced.
 - **Pending:**
   - The Arabic version of the 24 decision articles is drafted with the AI and matches the corrected English. It goes live only after a native Arabic finance speaker's review; three points on sukuk also need a Sharia reviewer. The same reviewer checks the 147 related names, which are live already.
   - Most sources of the corrections were seen in search results, not on the opened page.
