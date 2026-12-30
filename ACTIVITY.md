@@ -13,9 +13,10 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
   - The learning page opens with the learner's next step: start, resume, the next module, the simulation, or wait for the facilitator.
   - Locked modules are one quiet line each; one progress bar replaces the box per module.
   - In Arabic the footer's lists stand under their headings.
+  - Point 5, the lesson page: "Agree, do the three lesson page changes and show me pictures", then "Yes, merge the lesson page once its checks pass". Pull request #198, merged as `6a16238` at 07:47 UTC, live by 07:49 UTC: the green bar above a slide is white and quiet, one line of progress replaces the dots, and the counter opens a list of the slides.
 - **Pending:**
-  - Points 1 and 2 are agreed and not built yet. Points 5 (the lesson page) and 6 (no sound in the financial analysis demo) wait for a decision. Then a reply to Ali, sent only on Aiman's word.
-  - No row in the amendments log yet for #197 (the next free ID is A150).
+  - Points 1 and 2 are agreed and not built yet. Point 6 (no sound in the financial analysis demo): checked on 30 Dec, a demo visitor's narration is accepted today and all 32 clips exist; a visitor with no sign-in who opens a lesson address directly still gets "Narration unavailable". It waits for a decision. Then a reply to Ali, sent only on Aiman's word.
+  - No rows in the amendments log yet for #197 and #198 (the next free ID is A150).
   - Only Chromium was used for the pictures, with test data for the learner's progress.
 
 ## 29 Dec 2026: Narration plays on a laptop that still holds an old sign-in, and pull request #94 closed (website)
