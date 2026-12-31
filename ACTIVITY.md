@@ -9,14 +9,13 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 - **Email:** "Re: FinPlay: please review the Arabic of the decision articles" from Mohammed Yassin, 31 Dec 2026, with the reviewed file. Marked "Done".
 - **Decision (Aiman), 31 Dec 2026:** AI reviewers read all the Arabic in place of a full reading by Yassin; then "Send" (the seven questions to Yassin).
-- **What happened:** nothing changed on the live site or in a repository; the Arabic is a draft.
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #212, merged as `fe702df` at 14:54 UTC, live by 14:57 UTC: eight more mistakes in the English articles, found on the way, are corrected ("Approved"). Amendments log: row A159, pull request #213; the next free ID is A160. The Arabic is a draft and not live.
   - Yassin answered the 51 wording questions on the nine financing articles: 37 approved, 14 changed. The changes are in the draft.
   - Four AI reviewers who had not translated the texts read all 24 articles (2,829 texts) against the English: 25 mistakes corrected, 109 texts improved, and the same words used in every article. No native speaker has read the articles in full.
   - Seven questions went to Yassin by email the same day, with a request for the name of the specialist in Islamic banking.
 - **Pending:**
   - Yassin's seven answers. Then the Arabic goes into a test copy, with pictures for Aiman before anything goes live.
   - The sukuk article waits for a Sharia specialist (three points: the definition, trading, the buy-back price).
-  - Eight mistakes in the live English articles were found on the way; the corrections are prepared and wait for Aiman's approval.
 
 ## 30 Dec 2026: The learning page starts with one next step, and the Arabic footer lines up (website)
 
