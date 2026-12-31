@@ -5,6 +5,19 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 31 Dec 2026: The Arabic decision articles are reviewed, seven questions left (website)
+
+- **Email:** "Re: FinPlay: please review the Arabic of the decision articles" from Mohammed Yassin, 31 Dec 2026, with the reviewed file. Marked "Done".
+- **Decision (Aiman), 31 Dec 2026:** AI reviewers read all the Arabic in place of a full reading by Yassin; then "Send" (the seven questions to Yassin).
+- **What happened:** nothing changed on the live site or in a repository; the Arabic is a draft.
+  - Yassin answered the 51 wording questions on the nine financing articles: 37 approved, 14 changed. The changes are in the draft.
+  - Four AI reviewers who had not translated the texts read all 24 articles (2,829 texts) against the English: 25 mistakes corrected, 109 texts improved, and the same words used in every article. No native speaker has read the articles in full.
+  - Seven questions went to Yassin by email the same day, with a request for the name of the specialist in Islamic banking.
+- **Pending:**
+  - Yassin's seven answers. Then the Arabic goes into a test copy, with pictures for Aiman before anything goes live.
+  - The sukuk article waits for a Sharia specialist (three points: the definition, trading, the buy-back price).
+  - Eight mistakes in the live English articles were found on the way; the corrections are prepared and wait for Aiman's approval.
+
 ## 30 Dec 2026: The learning page starts with one next step, and the Arabic footer lines up (website)
 
 - **Email:** "RE: FinPlay [ Couldn't Resist ]" from Ali AlShouli, 5 Sep 2026 (six points). Answered on 30 Dec 2026: "Yes, send the reply to Ali and mark it Done". The reply covers all six points; the email and its copy have the category "Done".
