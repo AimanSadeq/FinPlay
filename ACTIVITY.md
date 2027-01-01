@@ -9,7 +9,7 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 - **Decision (Aiman), 1 Jan 2027:** "proceed".
 - **What changed:** repository `AimanSadeq/finance-gamification`, pull request #214, live by 11:53 UTC. The details are in the amendments log of that repository.
-- **Pending:** amendments log row, pull request #215, waits for Aiman's word.
+- **Amendments log:** row A160, pull request #215, merged on Aiman's "merge". The next free ID is A161.
 
 ## 31 Dec 2026: The Arabic decision articles are reviewed, seven questions left (website)
 
