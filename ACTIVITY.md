@@ -5,6 +5,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 1 Jan 2027: Website maintenance release
+
+- **Decision (Aiman), 1 Jan 2027:** "proceed".
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #214, live by 11:53 UTC. The details are in the amendments log of that repository.
+- **Pending:** amendments log row, pull request #215, waits for Aiman's word.
+
 ## 31 Dec 2026: The Arabic decision articles are reviewed, seven questions left (website)
 
 - **Email:** "Re: FinPlay: please review the Arabic of the decision articles" from Mohammed Yassin, 31 Dec 2026, with the reviewed file. Marked "Done".
