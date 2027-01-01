@@ -5,11 +5,17 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 1 Jan 2027: "Teams now" on the facilitator's Game controls (website)
+
+- **Decision (Aiman), 1 Jan 2027:** "Proceed" (the design), then "Yes, merge Teams now and add the log row".
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #220, live by 20:37 UTC. Game controls shows for each team in play whether it has confirmed, is typing, has not started or is on another step. Amendments log: row A163, pull request #221; the next free ID is A164.
+- **Pending:** the mobile app does not have it.
+
 ## 1 Jan 2027: Running a session made smoother (website)
 
 - **Decision (Aiman), 1 Jan 2027:** "Proceed" (build ten improvements in a test copy), then, after the pictures, "Do then merge".
 - **What changed:** repository `AimanSadeq/finance-gamification`, pull request #218, live by 20:09 UTC. Among them: Reset also ends the earnings call, the access code stays until "New code" is pressed, FinPlay asks "Is that you?" when a name is already in the team, team members can open the results, and a phone says what the team is waiting for. The details are in the amendments log of that repository (row A162, pull request #219). The next free ID is A163.
-- **Pending:** an overview of which teams have confirmed (needs a design first) and six small points about running a session.
+- **Pending:** six small points about running a session.
 
 ## 1 Jan 2027: Decision cards, Start and joining a team improved (website)
 
