@@ -5,6 +5,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 1 Jan 2027: Decision cards, Start and joining a team improved (website)
+
+- **Decision (Aiman), 1 Jan 2027:** "Proceed".
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #216, live by 13:22 UTC. Removing a decision also clears its amount, Start asks first when a game is under way, a join on a lost connection is explained, and amounts can be typed in Arabic digits. The details are in the amendments log of that repository.
+- **Pending:** amendments log row, pull request #217, waits for Aiman's word. The mobile app does not have the question at Start yet.
+
 ## 1 Jan 2027: Website maintenance release
 
 - **Decision (Aiman), 1 Jan 2027:** "proceed".
