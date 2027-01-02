@@ -5,6 +5,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 2 Jan 2027: Three packages live (running a session, data safety, reading)
+
+- **Decision (Aiman), 2 Jan 2027:** "release all three packages together", after the reports and pictures of the test copy.
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #241, live by 10:05 UTC. Once a team has opened its results, only the facilitator reopens that round. Clearer results, printed pages and round report. Screens stay steady when the database is slow. Larger and darker small texts, one amount button on each card, and zakat as a new term. No change to the database. The details are in the amendments log of that repository (rows A171 to A173, pull request #242; the next free ID is A174).
+- **Pending:** Aiman's word on the coding of rows A171 to A173, on a retention setting that is switched off, and a native finance reader for the Arabic text on zakat. Some database upkeep, the audio files and some page headers are left for later.
+
 ## 2 Jan 2027: Third website maintenance release
 
 - **Decision (Aiman), 2 Jan 2027:** "Proceed", after the report of the test copy.
