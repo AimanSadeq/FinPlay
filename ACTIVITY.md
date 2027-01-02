@@ -5,6 +5,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 2 Jan 2027: The figures on the decision cards (website)
+
+- **Decision (Aiman), 2 Jan 2027:** "Proceed" (put the seven fixes live with a log row, then build buttons for the direction of an amount in a test copy).
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #222, live by 05:54 UTC. Loan cards quote the interest rate the statements charge, share cards give the cash after the fee, cards say how much can still be raised, and the moving strip is a year-end forecast. How the game calculates results did not change. Amendments log: row A164, pull request #223; the next free ID is A165.
+- **Pending:** the buttons (Buy or Sell, Spend or Cut) are built in a test copy and wait for Aiman's decision. Self-paced cards do not explain what an amount does yet.
+
 ## 1 Jan 2027: "Teams now" on the facilitator's Game controls (website)
 
 - **Decision (Aiman), 1 Jan 2027:** "Proceed" (the design), then "Yes, merge Teams now and add the log row".
