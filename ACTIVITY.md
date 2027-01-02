@@ -9,7 +9,7 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 - **Decision (Aiman), 2 Jan 2027:** "Proceed", after the report of the test copy.
 - **What changed:** repository `AimanSadeq/finance-gamification`, pull request #238, live by 08:36 UTC. A facilitator's sign-in lasts 12 hours. The details are in the amendments log of that repository (row A170, pull request #239; the next free ID is A171).
-- **Pending:** Aiman's confirmation of the coding of row A170.
+- **Pending:** nothing on this item. Aiman confirmed the coding of row A170 (pull request #240).
 
 ## 2 Jan 2027: Payments and saved choices of self-paced learners (website)
 
