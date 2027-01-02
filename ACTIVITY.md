@@ -5,6 +5,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 2 Jan 2027: Payments and saved choices of self-paced learners (website)
+
+- **Decision (Aiman), 2 Jan 2027:** "Proceed", after the report of the test copy.
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #235, live by 08:09 UTC. A payment is applied once, and a learner's choices are saved together. No change to the database or the settings. Amendments log: row A169, pull request #236; the next free ID is A170.
+- **Pending:** Aiman's confirmation of the coding of row A169.
+
 ## 2 Jan 2027: Second website maintenance release
 
 - **Decision (Aiman), 2 Jan 2027:** "Proceed", after the report of the test copy.
