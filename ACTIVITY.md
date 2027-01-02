@@ -5,11 +5,17 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 2 Jan 2027: Buttons for the direction of an amount (website)
+
+- **Decision (Aiman), 2 Jan 2027:** "Proceed", after the pictures.
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #224, live by 06:08 UTC. Players press Buy or Sell, Spend or Cut, Borrow or Pay down, and type a plain amount with no minus sign; members recommend an amount the same way. Amendments log: row A165, pull request #225; the next free ID is A166.
+- **Pending:** the mobile app still needs the minus sign. The warning about the lenders' limit in self-paced play is next.
+
 ## 2 Jan 2027: The figures on the decision cards (website)
 
 - **Decision (Aiman), 2 Jan 2027:** "Proceed" (put the seven fixes live with a log row, then build buttons for the direction of an amount in a test copy).
 - **What changed:** repository `AimanSadeq/finance-gamification`, pull request #222, live by 05:54 UTC. Loan cards quote the interest rate the statements charge, share cards give the cash after the fee, cards say how much can still be raised, and the moving strip is a year-end forecast. How the game calculates results did not change. Amendments log: row A164, pull request #223; the next free ID is A165.
-- **Pending:** the buttons (Buy or Sell, Spend or Cut) are built in a test copy and wait for Aiman's decision. Self-paced cards do not explain what an amount does yet.
+- **Pending:** self-paced cards do not explain what an amount does yet.
 
 ## 1 Jan 2027: "Teams now" on the facilitator's Game controls (website)
 
