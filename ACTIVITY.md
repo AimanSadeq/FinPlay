@@ -5,6 +5,12 @@ Kept up to date by Claude Code sessions opened from the VIFM Cockpit (see CLAUDE
 
 ---
 
+## 2 Jan 2027: Second website maintenance release
+
+- **Decision (Aiman), 2 Jan 2027:** "Proceed", after the report of the test copy.
+- **What changed:** repository `AimanSadeq/finance-gamification`, pull request #232, live by 07:49 UTC. The details are in the amendments log of that repository (row A168, pull request #233; the next free ID is A169).
+- **Pending:** Aiman's confirmation of the coding of row A168.
+
 ## 2 Jan 2027: Website maintenance release
 
 - **Decision (Aiman), 2 Jan 2027:** "No session is running, proceed and add row A167".
